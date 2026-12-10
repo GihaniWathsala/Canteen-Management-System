@@ -1,0 +1,11 @@
+Your User ID is : UWU/CST/22/001
+Your Phone Number is : 774545450
+The Food You Ordered : A Parcel Of Ten String HoppersA Parcel Of One Those
+The Amount Of Food You Ordered From This Food Type : 1
+The Food You Ordered : A Piece Of Milk Rice
+The Amount Of Food You Ordered From This Food Type : 1
+The Food You Ordered : Rice & Curries with Fish
+The Amount Of Food You Ordered From This Food Type : 2
+The Total Amount You Owe : Rs.450.00
+
+**********This Order Is Confirm !!!**********

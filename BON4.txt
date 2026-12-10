@@ -1,0 +1,7 @@
+Your User ID is : CST22043
+Your Phone Number is : 773922462
+The Food You Ordered : Rice & Curries with Egg
+The Amount Of Food You Ordered From This Food Type : 2
+The Total Amount You Owe : Rs.280.00
+
+**********This Order Is Confirm !!!**********
